@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Edit Category</title>
+    <style>
+      body {
+        font-family: Arial;
+        margin: 20px;
+      }
+      input {
+        padding: 8px;
+        width: 300px;
+        margin: 10px 0;
+      }
+      button {
+        padding: 8px 20px;
+        background: #4caf50;
+        color: white;
+        border: none;
+        cursor: pointer;
+      }
+      a {
+        color: #008cba;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Edit Category</h1>
+
+    <form action="/category/edit/<%= category.id %>" method="POST">
+      <label>Category Name:</label><br />
+      <input type="text" name="name" value="<%= category.name %>" required />
+      <br />
+      <button type="submit">Update Category</button>
+    </form>
+
+    <br />
+    <a href="/category">Back to Categories</a>
+  </body>
+</html>
